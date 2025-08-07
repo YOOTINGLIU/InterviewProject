@@ -1,0 +1,15 @@
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\Infrastructure.dll.config
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\Infrastructure.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\Infrastructure.pdb
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\ApplicationCore.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\EntityFramework.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\EntityFramework.SqlServer.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\ApplicationCore.pdb
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\ApplicationCore.dll.config
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\EntityFramework.xml
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Release\EntityFramework.SqlServer.xml
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Release\Infrastructure.csproj.AssemblyReference.cache
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Release\Infrastructure.csproj.CoreCompileInputs.cache
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Release\Infrastructure.csproj.CopyComplete
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Release\Infrastructure.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Release\Infrastructure.pdb

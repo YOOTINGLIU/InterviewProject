@@ -1,0 +1,12 @@
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\ApplicationCore.dll.config
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\ApplicationCore.dll
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\ApplicationCore.pdb
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\EntityFramework.dll
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\EntityFramework.SqlServer.dll
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\EntityFramework.xml
+D:\OMGPLUS1\Bid_API\ApplicationCore\bin\Release\EntityFramework.SqlServer.xml
+D:\OMGPLUS1\Bid_API\ApplicationCore\obj\Release\ApplicationCore.csproj.AssemblyReference.cache
+D:\OMGPLUS1\Bid_API\ApplicationCore\obj\Release\ApplicationCore.csproj.CoreCompileInputs.cache
+D:\OMGPLUS1\Bid_API\ApplicationCore\obj\Release\ApplicationCore.csproj.CopyComplete
+D:\OMGPLUS1\Bid_API\ApplicationCore\obj\Release\ApplicationCore.dll
+D:\OMGPLUS1\Bid_API\ApplicationCore\obj\Release\ApplicationCore.pdb

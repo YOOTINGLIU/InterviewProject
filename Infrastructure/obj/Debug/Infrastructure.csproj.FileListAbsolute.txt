@@ -1,0 +1,30 @@
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\Infrastructure.dll.config
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\Infrastructure.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\Infrastructure.pdb
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\ApplicationCore.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\EntityFramework.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\EntityFramework.SqlServer.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\ApplicationCore.pdb
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\ApplicationCore.dll.config
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\EntityFramework.xml
+D:\OMGPLUS1\Bid_API\Infrastructure\bin\Debug\EntityFramework.SqlServer.xml
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Debug\Infrastructure.csproj.AssemblyReference.cache
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Debug\Infrastructure.csproj.CoreCompileInputs.cache
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Debug\Infrastructure.csproj.CopyComplete
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Debug\Infrastructure.dll
+D:\OMGPLUS1\Bid_API\Infrastructure\obj\Debug\Infrastructure.pdb
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\Infrastructure.dll.config
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\Infrastructure.dll
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\Infrastructure.pdb
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\ApplicationCore.dll
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\EntityFramework.dll
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\EntityFramework.SqlServer.dll
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\ApplicationCore.pdb
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\ApplicationCore.dll.config
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\EntityFramework.xml
+D:\practise code\InterviewProject\Infrastructure\bin\Debug\EntityFramework.SqlServer.xml
+D:\practise code\InterviewProject\Infrastructure\obj\Debug\Infrastructure.csproj.AssemblyReference.cache
+D:\practise code\InterviewProject\Infrastructure\obj\Debug\Infrastructure.csproj.CoreCompileInputs.cache
+D:\practise code\InterviewProject\Infrastructure\obj\Debug\Infrastructure.csproj.CopyComplete
+D:\practise code\InterviewProject\Infrastructure\obj\Debug\Infrastructure.dll
+D:\practise code\InterviewProject\Infrastructure\obj\Debug\Infrastructure.pdb
